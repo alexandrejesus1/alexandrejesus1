@@ -4,6 +4,7 @@ Technical support analyst moving into QA, based in São Paulo, Brazil.
 Experience
 
 2 years and 5 months in IT, from intern to technical support analyst: remote deployment of tablets running a banking app. I configured each device through a terminal, generated the activation keys, guided bank managers during on-site installation, solved installation problems before handover to the helpdesk, and tracked delivery requests in spreadsheets.
+
 I develop scripts in Lua for RedM multiplayer servers (Red Dead Redemption 2 roleplay), from planning to in-game testing with other players. More than 20 so far; the code is private. Some of them:
 missions with party play and split rewards, validated by the server;
 
