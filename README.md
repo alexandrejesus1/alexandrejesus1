@@ -1,7 +1,12 @@
-### Ola! eu sou o Alexandre Jesus
+### Hi, I'm Alexandre Jesus
+QA and AI-assisted development, based in Brazil.
 
-- 🌱 Cursando análise e desenvolvimento de sistemas
-- 📘 Estudando python
+I build software by directing AI coding agents (Claude Code) and I own the quality of what they produce: planning, code review and testing in a real environment.
+Studying QA: ISTQB Foundation (CTFL) concepts, test automation with Playwright, API testing with Postman, SQL.
+Main project here: saucedemo-playwright-tests, end-to-end and API tests in Playwright and TypeScript, running on GitHub Actions.
+Tools: Playwright, TypeScript, Lua, Postman, Git, GitHub Actions
+
+Portuguese (native). English (basic, reading only). I prefer written communication.
 
 <div align="center">
   <a href="https://github.com/alexandrejesus1">
