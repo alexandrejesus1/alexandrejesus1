@@ -1,5 +1,3 @@
-
-```markdown
 ### Hi, I'm Alexandre Jesus
 
 Technical support analyst moving into QA, based in São Paulo, Brazil.
@@ -36,7 +34,6 @@ Technical support analyst moving into QA, based in São Paulo, Brazil.
 **Courses (Alura):** Python, Django REST Framework, Git and GitHub
 
 Portuguese (native). English (basic, reading only). I prefer written communication.
-```
 
 
 
