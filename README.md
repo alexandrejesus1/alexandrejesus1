@@ -20,6 +20,10 @@ a shared library used by most of them;
 in development: character creator, creature capture and battles, NPC robbery.
 
 Custom Discord bots, made to order for clients.
+support tickets routed to the right team, with logs;
+a full transcript of the conversation sent to the person who was helped;
+automatic roles;
+look and options customized for each client, plus extra features on request, after I assess each one.
 
 A dragon game with online multiplayer, built by directing AI coding agents (Claude Code), with AI-generated pixel art.
 QA
