@@ -1,10 +1,17 @@
 ### Hi, I'm Alexandre Jesus
-QA and AI-assisted development, based in Brazil.
+Technical support analyst moving into QA, based in São Paulo, Brazil.
 
-I build software by directing AI coding agents and I own the quality of what they produce: planning, code review and testing in a real environment.
-Studying QA: ISTQB Foundation (CTFL) concepts, test automation with Playwright, API testing with Postman, SQL.
-Main project here: saucedemo-playwright-tests, end-to-end and API tests in Playwright and TypeScript, running on GitHub Actions.
-Tools: Playwright, TypeScript, Lua, Postman, Git, GitHub Actions
+Experience
+
+2 years and 5 months in IT, from intern to technical support analyst: remote deployment of tablets running a banking app. I configured each device through a terminal, generated the activation keys, guided bank managers during on-site installation, solved installation problems before handover to the helpdesk, and tracked delivery requests in spreadsheets.
+Personal game projects built by directing AI coding agents (Claude Code). I plan, review and test them with other players.
+QA
+
+saucedemo-playwright-tests: end-to-end and API tests in Playwright and TypeScript, running on GitHub Actions, with a documented bug report.
+Studying ISTQB Foundation (CTFL) concepts, API testing with Postman, and SQL.
+Tools: Playwright, TypeScript, Postman, Git, GitHub Actions, Lua
+
+Courses (Alura): Python, Django REST Framework, Git and GitHub
 
 Portuguese (native). English (basic, reading only). I prefer written communication.
 
