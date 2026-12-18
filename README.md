@@ -19,6 +19,8 @@ playable instruments, 3D dominoes and VIP management;
 a shared library used by most of them;
 in development: character creator, creature capture and battles, NPC robbery.
 
+Custom Discord bots, made to order for clients.
+
 A dragon game with online multiplayer, built by directing AI coding agents (Claude Code), with AI-generated pixel art.
 QA
 
